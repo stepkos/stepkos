@@ -14,9 +14,9 @@
 ### Technologies 🕹️
 - **Backend:** Django/DRF, Celery/Redis, FastAPI, Flask, Laravel
 - **DA/ML:** Pandas, Numpy, Matplotlib, Scikit-Learn, PyTorch
-- **Data Engineering:** Snowflake, dbt (Data Build Tool), Apache Spark, Agile Data Engine
-- **Databases:** PostgreSQL, Amazon S3, MS SQL Server, MySQL, SQLite, MongoDB
-- **Other:** Docker/Docker Compose, Selenium, Unity, Android Studio
+- **Data Engineering:** Databricks, Snowflake, dbt, Apache Spark, Agile Data Engine
+- **Databases:** PostgreSQL, Amazon S3, MS SQL Server, MySQL, MongoDB
+- **Other:** Docker/Docker Compose, Selenium, Unity, Xcode
 
 ### Other Tools 🔮
 - Git/GitHub, Bash/Unix
